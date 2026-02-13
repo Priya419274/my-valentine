@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Valentine 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgmusic" loop>
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+<button class="music-btn" onclick="playMusic()">🎵 Play Music</button>
+
+<div id="screen1" class="screen active">
+  <h1>Will you be my Valentine? 💖</h1>
+  <button onclick="go('screen2')">Yes 💘</button>
+  <button onclick="go('screen2')">No 😅</button>
+</div>
+
+<div id="screen2" class="screen">
+  <h1>My Letters For You 💌</h1>
+  <button onclick="go('letter1')">Letter 1</button>
+  <button onclick="go('letter2')">Letter 2</button>
+  <button onclick="go('letter3')">Letter 3</button>
+</div>
+
+<div id="letter1" class="screen">
+  <h1>Letter 1 💖</h1>
+  <p>I dunno how to start but I wsh my end will be with you..Unaku theiryadhu en life la ne evlo changes evlo love ne kuduthu iruka nu.. en life aiye thirupi potavan ne dha..ena vazhka idhunu veruthu pona enaku idhu illa life, idhudhan unmaiya life katnadhum nee dhaa..💋♥️una mari oru paiyan en life la kedachadhu na endha jenmathula senja puniyam theriyadhu enaku ana ini endha jenmathulaiyum una thaviya vera yarum enaku purushana vara kudadhunu andha kadavul ah vendikran🥹♥️thanks for coming into my life my dear😻😻❤️❤️</p>
+  <button onclick="go('screen2')">⬅ Back</button>
+</div>
+
+<div id="letter2" class="screen">
+  <h1>Letter 2 💌</h1>
+  <p>Una enaku starting la paartha apo endha feel um varala poga poga namba pesi start pana moments inum en manasula Iruku..namba frnds ah pesa start pana andha nimisham dha en vazhkaiya alaga mathuna moment..later namba neraiya pesunom neraiya share panom..ne enna kalaikradhu care panradhu elam avlo pidikum enaku🥰🤗 ne enmela vechi iruka love care ah vida na unmela adhigama vechi irukan 😚ana adha na velila katikamatan en nah una kenja vitu rasipan adha😉🤭 una enaku rmba pudika start pana andha nimisham ipo vara na marakala..ne un past pathi sona apo dha mudhal mudhala una oru paiyan oru ponna ipdi kuda love panni iruka mudiyuma nu na nenachi viyandhu ponan♥️ana na ipo vara god ku thanks slran andha ponnu ponadhala dha una mari oru paiyan enaku kedachi irukan😻enaku apo thonum en andha ponnu irundha edathula na irundhu iruka kudadhu apdi irundhu irundha sathiyama andha ponnu mari na una vitu irukamatan🫣♥️apo elam apdi thonum..ivlo kashtam pattu irukan ivana Nala pathukanum nu ana apo ne enoda clse frnd ah irundha enala idhu edhuvume share pana mudiyala ana andha moments elame rmba rmba beautiful ah irundhadhu enaku 😍🥹epodhume velila slra kadhal vida soladha kadhal rmba alaga irukum nu soluvanga na apo dha adha feel panan 😉</p>
+  <button onclick="go('screen2')">⬅ Back</button>
+</div>
+
+<div id="letter3" class="screen">
+  <h1>Letter 3 💍</h1>
+  <p>Ana idhu elathukum full stop vekra madhiri dha andha salem to Chennai enoda travel amanjadhu..anaiku night andha bus travel chill kaathu alagana malai peiyara climate idhu elame indha universe edho enta sola vara mariye irundhadhu..ana enaku anaiku Theriyala namakula irundha indha alagana kadhal anaiku start aagum nu..neraiya pesunom vidiya vidiya pesunom..na Salem la irundhu chennai vara varaikum pesunom🌝anaiku dha nambaloda song ah padunan kadhaipoma👀❤️ne anaiku ena di potu koptadhu enaku rmba pudichi irundhadhu idhuku munadiyum koptu iruka ana anaiku nambaloda bond rmba alaga therinjadhu enaku😻😻ne enna andha black dress la rmba alaga iruka nu sonadhu elame..namba ofc la en unna koptu koptu pesunan nah enaku unta oru bond create pananum nu thonuchu unkuda clse aganum thonuchu sometimes enku unta pesna manasu lesagum nu thonum..aprm namba movie pona apo snap la frnd aagi pesi palagi ipo namba mrrg aagi namaku papa veh poraka pora alavuku vandhu ninnu Iruku❤️😻enoda indha kaanji pona life ah oru alagana garden ah mathuna una na epaiyum Nala pathupan elar vidavum Nala pathupan😘❤️ne na namba 2 family elarum serndhu happy ah irupom ipo iruka mariye..na una neraiya hurt pani irukan I accept that but adha vida una neraiya love panni irukan panitu irukan..adha enaikum marakadha 🥰🥰I love you as always my dear mama❤️😘😻👀🌝😉💋🤗😚🫣♥️🧿🫂😍🥰Indha msg ah na unaku txt panra apo ayiram doubts varum yaruku txt panra ena panra nu ana idha padikra apo un kanula irundhu thanni varum idhukaga dha Ava anaiku namata maracha apdinu😚🫣idhuku munadi ne valentine day balentine day celebrate paniya nu theiryadhu aana ini na vandhutan la una ela moments um njy pana vepan Happy Valentines day thngo Love You Mamaa</p>
+  <button onclick="go('final')">Next ➡</button>
+</div>
+
+<div id="final" class="screen">
+  <h1>Us Forever ♾️</h1>
+  <img src="photo.jpg">
+<br>
+<button onclick="go('teddy')">>- Back</button>
+</div>
+
+<div id="teddy" class="screen">
+  <h1>Happy Valentine's Day 💖</h1>
+  <p>Love you as always 💕</p>
+
+  <video width="280" controls autoplay loop>
+    <source src="teddy.mp4" type="video/mp4">
+  </video>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
